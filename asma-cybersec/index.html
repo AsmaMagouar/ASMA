@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ASMA CYBERSEC — Cybersecurity services for businesses and individuals.">
+  <meta name="theme-color" content="#050d1b">
+  <title>ASMA CYBERSEC | Secure Your Digital Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="ASMA CYBERSEC home">
+        <span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 42 10v12c0 11-7.5 18.5-18 23C13.5 40.5 6 33 6 22V10L24 3Z"/><path d="m15 24 6 6 13-14"/></svg></span>
+        <span>ASMA <b>CYBERSEC</b></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-panel">
+        <div class="nav-links">
+          <a href="#home" data-i18n="navHome">Home</a><a href="#services" data-i18n="navServices">Services</a>
+          <a href="#about" data-i18n="navAbout">About</a><a href="#projects" data-i18n="navProjects">Projects</a>
+          <a href="#pricing" data-i18n="navPricing">Pricing</a><a href="#contact" data-i18n="navContact">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <label class="language-select"><span aria-hidden="true">◎</span>
+            <select id="languageSelect" aria-label="Choose language"><option value="en">EN</option><option value="fr">FR</option><option value="ar">AR</option></select>
+          </label>
+          <a class="button button-small" href="#contact" data-i18n="navQuote">Get a Quote <span>↗</span></a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse-dot"></span><span data-i18n="eyebrow">CYBERSECURITY AGENCY</span></div>
+        <h1 data-i18n="heroTitle">Secure Your<br>Digital <span>Future.</span></h1>
+        <p class="hero-description" data-i18n="heroText">Practical cybersecurity services to help protect your business, data and digital assets.</p>
+        <div class="hero-actions">
+          <a class="button" href="#services" data-i18n="explore">Explore Services <span>→</span></a>
+          <a class="button button-outline" href="#contact" data-i18n="contactUs">Contact Us</a>
+        </div>
+        <div class="trust-row">
+          <div><strong>360°</strong><span data-i18n="trustOne">Security mindset</span></div>
+          <div><strong>01:01</strong><span data-i18n="trustTwo">Personal approach</span></div>
+          <div><strong>24/7</strong><span data-i18n="trustThree">Security awareness</span></div>
+        </div>
+      </div>
+      <div class="hero-art reveal" aria-label="Abstract glowing cybersecurity shield illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="globe"><div class="globe-grid"></div></div>
+        <div class="shield-wrap">
+          <svg class="hero-shield" viewBox="0 0 260 300" role="img" aria-label="Shield and lock illustration">
+            <defs><linearGradient id="shieldGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#49d7ff"/><stop offset=".55" stop-color="#087bff"/><stop offset="1" stop-color="#1647b8"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+            <path d="M130 12 225 48v76c0 73-39 124-95 159-56-35-95-86-95-159V48L130 12Z" fill="#061a35" stroke="url(#shieldGrad)" stroke-width="8" filter="url(#glow)"/>
+            <path d="M130 31 207 60v65c0 59-30 101-77 132-47-31-77-73-77-132V60l77-29Z" fill="none" stroke="#43caff" stroke-opacity=".5" stroke-width="2"/>
+            <rect x="91" y="125" width="78" height="67" rx="12" fill="url(#shieldGrad)"/>
+            <path d="M107 126v-17a23 23 0 0 1 46 0v17" fill="none" stroke="#66dcff" stroke-width="10" stroke-linecap="round"/>
+            <circle cx="130" cy="153" r="8" fill="#061a35"/><path d="m130 159-5 16h10l-5-16Z" fill="#061a35"/>
+          </svg>
+        </div>
+        <div class="floating-tag tag-top"><span class="tag-icon">⌁</span><span><b>Digital protection</b><small>Built around your needs</small></span></div>
+        <div class="floating-tag tag-bottom"><span class="status-check">✓</span><span><b>Security first</b><small>Assess · Improve · Protect</small></span></div>
+        <div class="art-caption"><span></span><span data-i18n="artCaption">YOUR DIGITAL WORLD, BETTER PROTECTED</span></div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-heading reveal"><div class="section-kicker" data-i18n="servicesKicker">WHAT WE DO</div><h2 data-i18n="servicesTitle">Cybersecurity <span>Services</span></h2><p data-i18n="servicesText">Clear, practical support to strengthen your digital security.</p></div>
+        <div class="service-grid">
+          <article class="service-card reveal"><div class="service-icon">⌕</div><h3 data-i18n="s1Title">Security Audit</h3><p data-i18n="s1Text">Review your website or digital environment and identify security gaps.</p><a href="#contact" class="card-link" data-service="Security Audit" data-i18n="learnMore">Discuss this service ↗</a></article>
+          <article class="service-card reveal"><div class="service-icon">⌘</div><h3 data-i18n="s2Title">Penetration Testing</h3><p data-i18n="s2Text">Authorized security testing to evaluate how systems withstand attacks.</p><a href="#contact" class="card-link" data-service="Penetration Testing" data-i18n="learnMore">Discuss this service ↗</a></article>
+          <article class="service-card reveal"><div class="service-icon">◇</div><h3 data-i18n="s3Title">Vulnerability Assessment</h3><p data-i18n="s3Text">Identify, prioritize and explain weaknesses in your systems.</p><a href="#contact" class="card-link" data-service="Vulnerability Assessment" data-i18n="learnMore">Discuss this service ↗</a></article>
+          <article class="service-card reveal"><div class="service-icon">▣</div><h3 data-i18n="s4Title">Website Security</h3><p data-i18n="s4Text">Improve website configuration, access controls and protection.</p><a href="#contact" class="card-link" data-service="Website Security" data-i18n="learnMore">Discuss this service ↗</a></article>
+          <article class="service-card reveal"><div class="service-icon">◎</div><h3 data-i18n="s5Title">Security Consulting</h3><p data-i18n="s5Text">Get guidance to plan security improvements that fit your organization.</p><a href="#contact" class="card-link" data-service="Security Consulting" data-i18n="learnMore">Discuss this service ↗</a></article>
+          <article class="service-card reveal"><div class="service-icon">⌬</div><h3 data-i18n="s6Title">Security Awareness</h3><p data-i18n="s6Text">Help people recognize common threats and build safer habits.</p><a href="#contact" class="card-link" data-service="Security Awareness" data-i18n="learnMore">Discuss this service ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section" id="about">
+      <div class="container about-layout">
+        <div class="about-visual reveal"><div class="scan-line"></div><div class="terminal-card"><div class="terminal-top"><i></i><i></i><i></i><span>security-overview</span></div><div class="terminal-content"><p><span>$</span> assess --environment</p><p class="terminal-muted">Reviewing digital exposure...</p><p class="terminal-ok">✓ Scope defined</p><p class="terminal-ok">✓ Findings documented</p><p class="terminal-ok">✓ Recommendations prepared</p><div class="terminal-bars"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div></div><div class="visual-label">THINK SECURE. ACT SMART.</div></div>
+        <div class="about-copy reveal"><div class="section-kicker" data-i18n="aboutKicker">ABOUT ASMA CYBERSEC</div><h2 data-i18n="aboutTitle">Building a safer <span>digital world.</span></h2><p data-i18n="aboutText">ASMA CYBERSEC is a cybersecurity agency concept focused on helping individuals and organizations understand risk and improve their security posture through clear, responsible practices.</p><ul class="check-list"><li data-i18n="aboutPoint1">Solutions shaped around your needs</li><li data-i18n="aboutPoint2">Clear findings and practical guidance</li><li data-i18n="aboutPoint3">Responsible, permission-based testing</li></ul><a class="text-link" href="#contact" data-i18n="aboutCta">Let's talk about your security →</a></div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects"><div class="container">
+      <div class="section-heading reveal"><div class="section-kicker" data-i18n="projectsKicker">OUR APPROACH</div><h2 data-i18n="projectsTitle">From questions to <span>action.</span></h2><p data-i18n="projectsText">A transparent process designed to make security easier to understand.</p></div>
+      <div class="process-grid"><div class="process-item reveal"><span>01</span><h3 data-i18n="p1Title">Understand</h3><p data-i18n="p1Text">We discuss your goals, environment and authorized scope.</p></div><div class="process-item reveal"><span>02</span><h3 data-i18n="p2Title">Assess</h3><p data-i18n="p2Text">We review the agreed scope using appropriate methods.</p></div><div class="process-item reveal"><span>03</span><h3 data-i18n="p3Title">Improve</h3><p data-i18n="p3Text">You receive clear findings and prioritized next steps.</p></div></div>
+    </div></section>
+
+    <section class="pricing section" id="pricing"><div class="container">
+      <div class="section-heading reveal"><div class="section-kicker" data-i18n="pricingKicker">FLEXIBLE ENGAGEMENT</div><h2 data-i18n="pricingTitle">A plan that fits <span>your needs.</span></h2><p data-i18n="pricingText">Every environment is different. Request a tailored proposal.</p></div>
+      <div class="pricing-card reveal"><div><div class="plan-label" data-i18n="customPlan">CUSTOM PROPOSAL</div><h3 data-i18n="pricingCardTitle">Let's define your security scope.</h3><p data-i18n="pricingCardText">Pricing depends on the service, scope, complexity and timeline. Start with a conversation.</p></div><a class="button" href="#contact" data-i18n="requestQuote">Request a quote ↗</a></div>
+    </div></section>
+
+    <section class="contact section" id="contact"><div class="container contact-layout">
+      <div class="contact-copy reveal"><div class="section-kicker" data-i18n="contactKicker">GET IN TOUCH</div><h2 data-i18n="contactTitle">Let's secure what <span>matters.</span></h2><p data-i18n="contactText">Tell us a little about your needs. We'll use your message to understand the right next step.</p><div class="contact-note"><span>✉</span><div><b data-i18n="contactNoteTitle">Start a conversation</b><small data-i18n="contactNoteText">Use the form to request information or a proposal.</small></div></div></div>
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-row"><label><span data-i18n="labelName">Full name</span><input name="name" id="name" type="text" required minlength="2" placeholder="Your name"></label><label><span data-i18n="labelEmail">Email address</span><input name="email" id="email" type="email" required placeholder="name@example.com"></label></div>
+        <label><span data-i18n="labelType">I am a</span><select name="clientType" id="clientType"><option value="Individual" data-i18n="individual">Individual</option><option value="Business" data-i18n="business">Business</option></select></label>
+        <label><span data-i18n="labelService">Service of interest</span><select name="service" id="service"><option>Security Audit</option><option>Penetration Testing</option><option>Vulnerability Assessment</option><option>Website Security</option><option>Security Consulting</option><option>Security Awareness</option><option>Other</option></select></label>
+        <label><span data-i18n="labelMessage">Tell us about your needs</span><textarea name="message" id="message" rows="4" required minlength="10" placeholder="How can we help?"></textarea></label>
+        <button class="button form-submit" type="submit" data-i18n="sendMessage">Prepare message <span>→</span></button>
+        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        <small class="form-disclaimer" data-i18n="formDisclaimer">Demo form: it prepares an email draft on your device. It does not send or store data.</small>
+      </form>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark small-mark">◇</span><span>ASMA <b>CYBERSEC</b></span></a><p data-i18n="footerText">Security starts with a conversation.</p><span>© <span id="year"></span> ASMA CYBERSEC</span></div></footer>
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+</body>
+</html>

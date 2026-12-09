@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AS Sécurité – Cybersécurité</title>
+<meta name="claude:search" content="Boutique en ligne de services de cybersécurité au Maroc, en français, anglais et arabe. Style terminal sombre avec vert et cyan. On y trouve audit, pentest, surveillance, formation, une page à propos, un panier envoyé par WhatsApp et les coordonnées de contact.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500&display=swap">
+<style>
+:root{--bg:#070C11;--panel:#0D1620;--line:#1E3140;--tx:#C8D6DE;--mut:#8196A4;--g:#3DFF8F;--c:#4CC9F0;--w:#FFB454;--r:#FF5C6C;--on:#04140B;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#EEF3F1;--panel:#FFFFFF;--line:#C3D1CC;--tx:#10222B;--mut:#4B6069;--g:#195bad;--c:#0A6E96;--w:#9A5B00;--r:#C0273A;--on:#FFFFFF;color-scheme:light}}
+:root[data-theme="light"]{--bg:#EEF3F1;--panel:#FFFFFF;--line:#C3D1CC;--tx:#10222B;--mut:#4B6069;--g:#087222;--c:#0A6E96;--w:#9A5B00;--r:#C0273A;--on:#FFFFFF;color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;color:var(--tx);font:400 17px/1.65 "IBM Plex Sans","IBM Plex Sans Arabic",system-ui,sans-serif;background:var(--bg) linear-gradient(var(--line) 1px,transparent 1px) 0 0/44px 44px;background-blend-mode:normal}
+body::before{content:"";position:fixed;inset:0;background:var(--bg);opacity:.93;z-index:-1}
+h1,h2,h3,.mono,.btn,.price,nav a{font-family:"JetBrains Mono","IBM Plex Sans Arabic",monospace}
+h1,h2,h3{margin:0;line-height:1.2}
+a{color:var(--c)}
+:focus-visible{outline:2px solid var(--w);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:var(--bg)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0;flex-wrap:wrap}
+.logo{font:700 20px "JetBrains Mono",monospace;text-decoration:none;color:var(--g)}
+.logo::before{content:"> "}
+nav .links{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+nav .links a{color:var(--tx);text-decoration:none;font-size:14px}
+nav .links a:hover{color:var(--g)}
+.lang{display:flex;gap:4px}
+.lang button{font:500 12px "JetBrains Mono",monospace;background:none;color:var(--mut);border:1px solid var(--line);border-radius:3px;padding:4px 7px;cursor:pointer}
+.lang button[aria-pressed="true"]{color:var(--on);background:var(--g);border-color:var(--g)}
+.btn{font-size:14px;font-weight:500;background:var(--g);color:var(--on);border:1px solid var(--g);border-radius:3px;padding:10px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.alt{background:transparent;color:var(--g)}
+.hero{padding:64px 0 52px;display:grid;gap:34px;grid-template-columns:1fr 1.1fr;align-items:center}
+.hero h1{font-size:clamp(30px,4.6vw,50px);font-weight:700;letter-spacing:-.02em;color:#fff}
+:root:not([data-theme="dark"]) .hero h1{color:var(--tx)}
+@media (prefers-color-scheme:dark){.hero h1{color:#fff}}
+.hero p{color:var(--mut);font-size:18px;margin:16px 0 24px;max-width:50ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.term{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;direction:ltr;text-align:left}
+.term .bar{display:flex;gap:6px;align-items:center;padding:9px 12px;border-bottom:1px solid var(--line);color:var(--mut);font:12px "JetBrains Mono",monospace}
+.term .bar i{width:10px;height:10px;border-radius:50%;background:var(--line);display:inline-block}
+.term pre{margin:0;padding:16px;min-height:236px;font:13.5px/1.7 "JetBrains Mono",monospace;white-space:pre-wrap;overflow-x:auto}
+.t-c{color:var(--c)}.t-g{color:var(--g)}.t-w{color:var(--w)}.t-r{color:var(--r)}
+section{padding:54px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(22px,3.4vw,30px);color:var(--g);margin-bottom:8px}
+section h2::before{content:"## ";color:var(--mut)}
+.sub{color:var(--mut);margin:0 0 28px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.svc{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.svc h3{font-size:17px;color:var(--c)}
+.svc p{margin:0;color:var(--mut);font-size:15.5px;flex:1}
+.svc .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.price{font-weight:700;font-size:19px;color:var(--g)}
+.price small{font-weight:400;font-size:12px;color:var(--mut)}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:32px}
+.about p{margin:0 0 14px;max-width:60ch}
+.about dl{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:4px 18px}
+.about dl div{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.about dl div:last-child{border:0}
+.about dt{color:var(--mut)}
+.about dd{margin:0;font-weight:500;text-align:end;font-size:15px}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:30px}
+.vals h3{font-size:16px;color:var(--w);margin-bottom:4px}
+.vals p{margin:0;color:var(--mut);font-size:15.5px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px;counter-reset:s;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;padding-inline-start:46px;position:relative;color:var(--mut)}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:32px;height:32px;border:1px solid var(--g);color:var(--g);border-radius:3px;display:grid;place-items:center;font:700 15px "JetBrains Mono",monospace}
+.steps b{display:block;font:700 16px "JetBrains Mono","IBM Plex Sans Arabic",monospace;color:var(--tx)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.contact dl{margin:0}
+.contact dt{font:500 14px "JetBrains Mono","IBM Plex Sans Arabic",monospace;color:var(--g);margin-top:14px}
+.contact dd{margin:2px 0 0;color:var(--mut)}
+form{display:grid;gap:12px}
+label{display:grid;gap:4px;font-weight:500;font-size:15px}
+input,textarea{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:3px;background:var(--panel);color:var(--tx);width:100%}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mut);font-size:14px;background:var(--bg)}
+#count{background:var(--w);color:#111;border-radius:3px;padding:0 6px;margin-inline-start:8px;font-size:12px;font-weight:700}
+#drawer{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(420px,100%);background:var(--panel);border-inline-start:1px solid var(--line);padding:calc(18px + env(safe-area-inset-top,0px)) 18px calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(105%);transition:transform .25s;overflow:auto;z-index:20;display:flex;flex-direction:column;gap:12px}
+[dir="rtl"] #drawer{transform:translateX(-105%)}
+#drawer.open,[dir="rtl"] #drawer.open{transform:none}
+#drawer h2{font-size:20px;color:var(--g)}#drawer h2::before{content:"$ ";color:var(--mut)}
+#drawer .item{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:8px 0;font-size:15px}
+#drawer .item button{background:none;border:0;color:var(--r);cursor:pointer;font:inherit;padding:0}
+#veil{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:15;display:none}
+#veil.on{display:block}
+.total{font:700 19px "JetBrains Mono",monospace;display:flex;justify-content:space-between;color:var(--g)}
+.note{font-size:13.5px;color:var(--mut);margin:0}
+@media (max-width:760px){.hero,.contact,.about{grid-template-columns:1fr}.hero{padding-top:40px}}
+@media (prefers-reduced-motion:reduce){#drawer{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top">as.securite</a>
+<div class="links">
+<a href="#top" data-i="home"></a><a href="#apropos" data-i="about"></a><a href="#services" data-i="svc"></a><a href="#contact" data-i="contact"></a>
+<div class="lang"><button type="button" data-l="fr" aria-pressed="true">FR</button><button type="button" data-l="en" aria-pressed="false">EN</button><button type="button" data-l="ar" aria-pressed="false">AR</button></div>
+<button class="btn" id="cartBtn" type="button"><span data-i="cart"></span><span id="count">0</span></button>
+</div>
+</nav></div></header>
+
+<main id="top">
+<div class="wrap hero">
+<div>
+<h1 data-i="h1"></h1>
+<p data-i="hp"></p>
+<div class="cta"><a class="btn" href="#services" data-i="c1"></a><a class="btn alt" href="#contact" data-i="c2"></a></div>
+</div>
+<div class="term" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><span>as@casablanca:~ (demo)</span></div><pre id="term"></pre></div>
+</div>
+
+<section id="apropos"><div class="wrap">
+<h2 data-i="at"></h2>
+<p class="sub" data-i="as"></p>
+<div class="about">
+<div><p data-i="ap1"></p><p data-i="ap2"></p></div>
+<dl>
+<div><dt data-i="l1"></dt><dd>AS Sécurité</dd></div>
+<div><dt data-i="l2"></dt><dd>2024</dd></div>
+<div><dt data-i="l3"></dt><dd>Casablanca, MA</dd></div>
+<div><dt data-i="l5"></dt><dd>5</dd></div>
+</dl>
+</div>
+<div class="vals">
+<div><h3 data-i="v1t"></h3><p data-i="v1"></p></div>
+<div><h3 data-i="v2t"></h3><p data-i="v2"></p></div>
+<div><h3 data-i="v3t"></h3><p data-i="v3"></p></div>
+</div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<h2 data-i="st"></h2>
+<p class="sub" data-i="ss"></p>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section><div class="wrap">
+<h2 data-i="ht"></h2>
+<ol class="steps" style="margin-top:26px">
+<li><b data-i="w1t"></b><span data-i="w1"></span></li>
+<li><b data-i="w2t"></b><span data-i="w2"></span></li>
+<li><b data-i="w3t"></b><span data-i="w3"></span></li>
+<li><b data-i="w4t"></b><span data-i="w4"></span></li>
+</ol>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2 data-i="ct"></h2>
+<p class="sub" data-i="cs"></p>
+<div class="contact">
+<dl>
+<dt data-i="k1"></dt><dd><a href="tel:+212725268204" dir="ltr">+212 7 25 26 82 04</a></dd>
+<dt data-i="k2"></dt><dd><a href="mailto:contact@as-securite.ma">contact@as-securite.ma</a></dd>
+<dt data-i="k3"></dt><dd data-i="addr"></dd>
+<dt data-i="k4"></dt><dd data-i="hrs"></dd>
+</dl>
+<form id="cform">
+<label><span data-i="fn"></span><input name="n" required autocomplete="name"></label>
+<label><span data-i="fe"></span><input name="e" type="email" required autocomplete="email"></label>
+<label><span data-i="fm"></span><textarea name="m" rows="4" required></textarea></label>
+<button class="btn" type="submit" data-i="fs"></button>
+</form>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap" data-i="ft"></div></footer>
+
+<div id="veil"></div>
+<aside id="drawer" aria-label="Cart" aria-hidden="true">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><h2 data-i="ot"></h2><button class="btn alt" id="close" type="button" data-i="cl"></button></div>
+<div id="items"></div>
+<div class="total"><span data-i="tot"></span><span id="tot">0 MAD</span></div>
+<form id="oform">
+<label><span data-i="fnm"></span><input name="n" required autocomplete="name"></label>
+<label><span data-i="fco"></span><input name="c" autocomplete="organization"></label>
+<label><span data-i="ftl"></span><input name="t" type="tel" required autocomplete="tel"></label>
+<button class="btn" type="submit" data-i="wb"></button>
+</form>
+<p class="note" id="msg"></p>
+</aside>
+
+<script>
+var D={
+fr:{home:"Accueil",about:"À propos",svc:"Services",contact:"Contact",cart:"Panier",h1:"Trouvez les failles avant les pirates.",hp:"Audits, tests d’intrusion, surveillance et formation pour les entreprises marocaines. Choisissez un service, ajoutez-le au panier, nous répondons sous 24 heures.",c1:"Voir les services",c2:"Parler à un expert",at:"À propos d’AS Sécurité",as:"Une équipe marocaine qui protège les systèmes des PME et des boutiques en ligne.",ap1:"AS Sécurité est née à Casablanca d’un constat : beaucoup d’entreprises découvrent leurs failles après une attaque. Nous les cherchons avant, avec les méthodes des pirates, et nous expliquons les résultats simplement.",ap2:"Notre équipe réunit des ingénieurs sécurité, des testeurs d’intrusion et des juristes de la protection des données. Nous travaillons en français, en arabe et en anglais.",l1:"Raison sociale",l2:"Création",l3:"Siège",l5:"Équipe",l6:"Certifications",v1t:"Confidentialité",v1:"Chaque mission est couverte par un accord de confidentialité signé avant le début.",v2t:"Clarté",v2:"Des rapports lisibles par un dirigeant, avec les actions classées par priorité.",v3t:"Proximité",v3:"Un interlocuteur unique au Maroc, joignable par téléphone ou WhatsApp.",st:"Nos services",ss:"Prix indicatifs en dirhams, hors taxes. Le devis final dépend de votre système.",add:"Ajouter",u1:"une fois",u2:"par mois",u3:"par session",u4:"par intervention",
+s1n:"Audit de sécurité web",s1d:"Analyse de votre site ou application : injections, accès, configuration.",s2n:"Test d’intrusion (pentest)",s2d:"Attaque simulée et contrôlée de votre système, avec preuves et corrections.",s3n:"Surveillance 24h/24",s3d:"Détection des attaques en continu et alertes immédiates à votre équipe.",s4n:"Formation anti-phishing",s4d:"Faux emails envoyés à vos employés, puis session de sensibilisation.",s5n:"Conformité Loi 09-08",s5d:"Mise en règle avec la CNDP : registre, politique, mesures techniques.",s6n:"Réponse à incident",s6d:"Un expert intervient après un piratage : isoler, nettoyer, restaurer.",
+ht:"Comment ça se passe",w1t:"Vous commandez",w1:"Choisissez vos services et envoyez la commande.",w2t:"Nous cadrons",w2:"Un expert vous appelle pour définir le périmètre.",w3t:"Nous testons",w3:"Intervention encadrée par un accord de confidentialité.",w4t:"Vous recevez le rapport",w4:"Failles classées par gravité, avec les corrections à faire.",ct:"Contact",cs:"Une question avant de commander ? Écrivez-nous.",k1:"Téléphone / WhatsApp",k2:"Email",k3:"Adresse",k4:"Horaires",k5:"Réseaux",addr:"Boulevard Zerktouni, Casablanca, Maroc",hrs:"Lundi–vendredi, 9h–18h. Urgences : 24h/24.",fn:"Nom",fe:"Email",fm:"Message",fs:"Envoyer par email",ot:"Votre panier",cl:"Fermer",em:"Le panier est vide. Ajoutez un service pour commencer.",tot:"Total",fnm:"Nom complet",fco:"Entreprise",ftl:"Téléphone",wb:"Envoyer la commande par WhatsApp",nt:"Aucun paiement en ligne : un expert confirme le devis avec vous.",ne:"Ajoutez d’abord un service au panier.",ok:"WhatsApp s’ouvre avec votre commande. Envoyez le message pour confirmer.",rm:"Retirer",wa:"Bonjour, je souhaite commander :",ft:"© 2026 AS Sécurité, Casablanca. Tous droits réservés."},
+en:{home:"Home",about:"About",svc:"Services",contact:"Contact",cart:"Cart",h1:"Find the flaws before attackers do.",hp:"Audits, penetration tests, monitoring and training for Moroccan businesses. Pick a service, add it to your cart, and we reply within 24 hours.",c1:"View services",c2:"Talk to an expert",at:"About AS Sécurité",as:"A Moroccan team protecting the systems of small businesses and online shops.",ap1:"AS Sécurité started in Casablanca from one observation: many companies only find their weaknesses after an attack. We look for them first, using attackers’ methods, and explain the results simply.",ap2:"Our team brings together security engineers, penetration testers and data-protection lawyers. We work in French, Arabic and English.",l1:"Company name",l2:"Founded",l3:"Headquarters",l5:"Team",l6:"Certifications",v1t:"Confidentiality",v1:"Every engagement is covered by an NDA signed before work starts.",v2t:"Clarity",v2:"Reports a manager can read, with actions ranked by priority.",v3t:"Proximity",v3:"One contact in Morocco, reachable by phone or WhatsApp.",st:"Our services",ss:"Indicative prices in dirhams, excluding tax. The final quote depends on your system.",add:"Add",u1:"one-off",u2:"per month",u3:"per session",u4:"per call-out",
+s1n:"Web security audit",s1d:"We review your site or app: injections, access control, configuration.",s2n:"Penetration test",s2d:"A controlled simulated attack on your system, with proof and fixes.",s3n:"24/7 monitoring",s3d:"Continuous attack detection and instant alerts to your team.",s4n:"Anti-phishing training",s4d:"Fake emails sent to your staff, followed by an awareness session.",s5n:"Law 09-08 compliance",s5d:"Get CNDP-compliant: register, policy, technical measures.",s6n:"Incident response",s6d:"An expert steps in after a breach: contain, clean, restore.",
+ht:"How it works",w1t:"You order",w1:"Choose your services and send the order.",w2t:"We scope",w2:"An expert calls you to define the scope.",w3t:"We test",w3:"Controlled work under a signed NDA.",w4t:"You get the report",w4:"Findings ranked by severity, with fixes.",ct:"Contact",cs:"A question before ordering? Write to us.",k1:"Phone / WhatsApp",k2:"Email",k3:"Address",k4:"Hours",k5:"Social",addr:"Boulevard Zerktouni, Casablanca, Morocco",hrs:"Monday–Friday, 9am–6pm. Emergencies: 24/7.",fn:"Name",fe:"Email",fm:"Message",fs:"Send by email",ot:"Your cart",cl:"Close",em:"Your cart is empty. Add a service to start.",tot:"Total",fnm:"Full name",fco:"Company",ftl:"Phone",wb:"Send order via WhatsApp",nt:"No online payment: an expert confirms the quote with you.",ne:"Add a service to the cart first.",ok:"WhatsApp opens with your order. Send the message to confirm.",rm:"Remove",wa:"Hello, I would like to order:",ft:"© 2026 AS Sécurité, Casablanca. All rights reserved."},
+ar:{home:"الرئيسية",about:"من نحن",svc:"الخدمات",contact:"اتصل بنا",cart:"السلة",h1:"اكتشف الثغرات قبل المخترقين.",hp:"تدقيق واختبار اختراق ومراقبة وتدريب للشركات المغربية. اختر خدمة وأضفها إلى السلة وسنردّ خلال 24 ساعة.",c1:"عرض الخدمات",c2:"تحدّث مع خبير",at:"عن AS Sécurité",as:"فريق مغربي يحمي أنظمة الشركات الصغرى والمتاجر الإلكترونية.",ap1:"وُلدت AS Sécurité في الدار البيضاء من ملاحظة بسيطة: كثير من الشركات تكتشف ثغراتها بعد الهجوم. نحن نبحث عنها قبل ذلك بأساليب المخترقين، ونشرح النتائج ببساطة.",ap2:"يضم فريقنا مهندسي أمن ومختبري اختراق وقانونيين في حماية المعطيات. نعمل بالعربية والفرنسية والإنجليزية.",l1:"الاسم التجاري",l2:"تاريخ التأسيس",l3:"المقر",l5:"الفريق",l6:"الشهادات",v1t:"السرّية",v1:"كل مهمة مغطاة باتفاقية سرّية موقّعة قبل البدء.",v2t:"الوضوح",v2:"تقارير يفهمها المدير، مع إجراءات مرتبة حسب الأولوية.",v3t:"القرب",v3:"محاور واحد في المغرب، متاح بالهاتف أو واتساب.",st:"خدماتنا",ss:"الأسعار تقريبية بالدرهم دون احتساب الضريبة. العرض النهائي يتوقف على نظامك.",add:"أضف",u1:"مرة واحدة",u2:"شهريًا",u3:"للجلسة",u4:"للتدخل",
+s1n:"تدقيق أمن المواقع",s1d:"نفحص موقعك أو تطبيقك: الحقن، صلاحيات الوصول، الإعدادات.",s2n:"اختبار الاختراق",s2d:"هجوم تجريبي مضبوط على نظامك مع الأدلة والإصلاحات.",s3n:"مراقبة على مدار الساعة",s3d:"رصد مستمر للهجمات وتنبيه فوري لفريقك.",s4n:"تدريب ضد التصيّد",s4d:"رسائل مزيّفة تُرسل لموظفيك ثم جلسة توعية.",s5n:"المطابقة للقانون 09-08",s5d:"الامتثال لمتطلبات اللجنة الوطنية CNDP: سجلات وسياسة وإجراءات تقنية.",s6n:"الاستجابة للحوادث",s6d:"خبير يتدخل بعد الاختراق: عزل وتنظيف واستعادة.",
+ht:"كيف يتم الأمر",w1t:"تطلب",w1:"اختر خدماتك وأرسل الطلب.",w2t:"نحدد النطاق",w2:"يتصل بك خبير لتحديد نطاق العمل.",w3t:"نختبر",w3:"تدخل منظّم بموجب اتفاقية سرّية.",w4t:"تستلم التقرير",w4:"ثغرات مرتبة حسب الخطورة مع طريقة الإصلاح.",ct:"اتصل بنا",cs:"عندك سؤال قبل الطلب؟ راسلنا.",k1:"الهاتف / واتساب",k2:"البريد الإلكتروني",k3:"العنوان",k4:"أوقات العمل",k5:"الشبكات",addr:"شارع الزرقطوني، الدار البيضاء، المغرب",hrs:"من الاثنين إلى الجمعة، 9:00–18:00. الطوارئ: 24/24.",fn:"الاسم",fe:"البريد الإلكتروني",fm:"الرسالة",fs:"إرسال بالبريد",ot:"سلتك",cl:"إغلاق",em:"السلة فارغة. أضف خدمة للبدء.",tot:"المجموع",fnm:"الاسم الكامل",fco:"الشركة",ftl:"الهاتف",wb:"إرسال الطلب عبر واتساب",nt:"لا يوجد دفع إلكتروني: يؤكد لك خبير العرض.",ne:"أضف خدمة إلى السلة أولًا.",ok:"سيفتح واتساب برسالة الطلب. أرسلها للتأكيد.",rm:"حذف",wa:"مرحبًا، أريد طلب:",ft:"© 2026 AS Sécurité، الدار البيضاء. جميع الحقوق محفوظة."}};
+var P=[4500,12000,3900,2800,6500,8000],U=["u1","u1","u2","u3","u1","u4"],cart={},lang="fr";
+var $=function(i){return document.getElementById(i)};
+var T=function(k){return D[lang][k]};
+var F=function(n){return n.toLocaleString(lang==="ar"?"ar-MA":lang==="en"?"en-US":"fr-FR")+" MAD"};
+function grid(){$("grid").innerHTML=P.map(function(p,i){var k="s"+(i+1);return '<article class="svc"><h3>'+T(k+"n")+'</h3><p>'+T(k+"d")+'</p><div class="row"><span class="price">'+F(p)+' <small>'+T(U[i])+'</small></span><button class="btn" type="button" data-add="'+i+'">'+T("add")+'</button></div></article>'}).join("")}
+function render(){var ids=Object.keys(cart),t=0,c=0;
+$("items").innerHTML=ids.length?ids.map(function(i){var q=cart[i];t+=P[i]*q;c+=q;return '<div class="item"><span>'+T("s"+(+i+1)+"n")+' × '+q+'</span><span>'+F(P[i]*q)+' <button type="button" data-rm="'+i+'">'+T("rm")+'</button></span></div>'}).join(""):'<p class="note">'+T("em")+'</p>';
+$("tot").textContent=F(t);$("count").textContent=c}
+function apply(l){lang=l;var h=document.documentElement;h.lang=l;h.dir=l==="ar"?"rtl":"ltr";
+document.querySelectorAll("[data-i]").forEach(function(e){e.textContent=T(e.getAttribute("data-i"))});
+document.querySelectorAll("[data-l]").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-l")===l)});
+$("msg").textContent=T("nt");grid();render()}
+function open(o){$("drawer").classList.toggle("open",o);$("veil").classList.toggle("on",o);$("drawer").setAttribute("aria-hidden",!o)}
+document.addEventListener("click",function(e){var t=e.target,a=t.getAttribute("data-add"),r=t.getAttribute("data-rm"),l=t.getAttribute("data-l");
+if(a!==null){cart[a]=(cart[a]||0)+1;render();open(true)}
+if(r!==null){delete cart[r];render()}
+if(l)apply(l)});
+$("cartBtn").onclick=function(){open(true)};$("close").onclick=$("veil").onclick=function(){open(false)};
+document.addEventListener("keydown",function(e){if(e.key==="Escape")open(false)});
+$("oform").onsubmit=function(e){e.preventDefault();var ids=Object.keys(cart);
+if(!ids.length){$("msg").textContent=T("ne");return}
+var f=e.target,t=0,l=ids.map(function(i){t+=P[i]*cart[i];return "- "+T("s"+(+i+1)+"n")+" × "+cart[i]}).join("\n");
+var txt=T("wa")+"\n"+l+"\nTotal: "+F(t)+"\n"+f.n.value+" / "+f.c.value+" / "+f.t.value;
+window.open("https://wa.me/212725268204?text="+encodeURIComponent(txt),"_blank");
+fetch("/api/orders",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:f.n.value,company:f.c.value,phone:f.t.value,items:ids.map(function(i){return {id:+i+1,qty:cart[i]}})})}).catch(function(){});
+$("msg").textContent=T("ok")};
+$("cform").onsubmit=function(e){e.preventDefault();var f=e.target;
+var b=f.querySelector("button");
+fetch("/api/contact",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:f.n.value,email:f.e.value,message:f.m.value})}).then(function(r){if(!r.ok)throw 0;f.reset();b.textContent="✓ OK";setTimeout(function(){b.textContent=T("fs")},2500)}).catch(function(){location.href="mailto:contact@as-securite.ma?subject="+encodeURIComponent("Message: "+f.n.value)+"&body="+encodeURIComponent(f.m.value+"\n\n"+f.e.value)})};
+apply("fr");
+var L=[["t-c","$ as-scan --target exemple.ma"],["t-g","[+] TLS 1.3 ................ OK"],["t-g","[+] Security headers ....... OK"],["t-w","[!] Port 3389 (RDP) ........ OPEN"],["t-w","[!] admin / admin123 ....... WEAK"],["t-r","[x] /backup.zip ............ EXPOSED"],["t-c","> 3 findings. Report ready."]];
+var pre=$("term"),calm=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function line(i){if(i>=L.length)return;var d=document.createElement("div");d.className=L[i][0];pre.appendChild(d);var s=L[i][1],j=0;
+if(calm){d.textContent=s;line(i+1);return}
+(function ch(){d.textContent=s.slice(0,++j);if(j<s.length)setTimeout(ch,i?9:34);else setTimeout(function(){line(i+1)},i?150:420)})()}
+line(0);
+</script>
+</body>
+</html>
